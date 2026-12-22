@@ -26,7 +26,7 @@ image:
 
 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%;">
   <iframe 
-    src="https://www.google.com/maps/d/edit?mid=1knS6HBuynSjYK5mPhnqXtYO-nHRQ-jU&usp=sharing" 
+    src="https://www.google.com/maps/d/embed?mid=1knS6HBuynSjYK5mPhnqXtYO-nHRQ-jU&ehbc=2E312F" 
     style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;"
     allowfullscreen=""
     loading="lazy">
